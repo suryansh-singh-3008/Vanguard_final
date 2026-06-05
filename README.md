@@ -74,3 +74,13 @@ python motion_detection.py   # runs locally, not integrated into the server
 ```
 *Built for the Google Gemini Developer Challenge*
 *Resilience. Inclusivity. Intelligence.*
+
+## Key Features
+
+-  Real-time hazard detection and classification
+-  Gemini-powered emergency analysis
+-  Dynamic safe-route generation using Dijkstra
+-  Accessibility-aware evacuation paths
+-  Live updates via Firestore + SSE
+-  CCTV integration with YOLOv8
+-  Cloud + Edge AI resilience
